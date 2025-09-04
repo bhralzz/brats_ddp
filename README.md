@@ -1,2 +1,4 @@
 # brats_ddp
-Brain Tumor Segmentation DDP based on MONAI
+Wavelet based Brain Tumor Segmentation 
+using DDP 
+based on MONAI
